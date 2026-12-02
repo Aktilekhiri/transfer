@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Название вкладки браузера -->
+    <title>Discover Kyrgyzstan | Premium Travel</title>
+    <meta name="description" content="Discover the majestic mountains, breathtaking nature and unforgettable adventures of Kyrgyzstan.">
+    
+    <!-- Шрифты Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Manrope:wght@700;800&family=Plus+Jakarta+Sans:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Иконки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- НАВИГАЦИЯ -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">DISCOVER KYRGYZSTAN</a>
+            <div class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#about">About</a>
+                <a href="#gallery">Gallery</a>
+            </div>
+            <div class="nav-actions">
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="btn-primary">Plan Your Trip</button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ГЛАВНЫЙ ЭКРАН (HERO) -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="animate-text">DISCOVER KYRGYZSTAN</h1>
+            <p class="animate-text delay-1">A land of majestic mountains, breathtaking nature and unforgettable adventures.</p>
+            <div class="hero-buttons animate-text delay-2">
+                <a href="#destinations" class="btn-primary">EXPLORE DESTINATIONS</a>
+                <a href="#about" class="btn-secondary">DISCOVER KYRGYZSTAN</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL TO EXPLORE</span>
+            <i class="fa-solid fa-chevron-down animate-bounce"></i>
+        </div>
+    </header>
+
+    <!-- НАПРАВЛЕНИЯ -->
+    <section id="destinations" class="destinations-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Explore Our Top Destinations</h2>
+                    <p>Six incredible places. One unforgettable country.</p>
+                </div>
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="search-input" placeholder="Search destinations...">
+                </div>
+            </div>
+
+            <div class="grid" id="destination-grid">
+                <!-- Карточка 1 -->
+                <a href="#" class="card">
+                    <img src="images/hero.jpg" alt="Alatoo Resort" class="card-img">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <span class="category">Mountain Resort</span>
+                        <h3>ALATOO RESORT</h3>
+                        <p>Discover a beautiful mountain resort surrounded by snowy peaks and unforgettable alpine scenery.</p>
+                        <span class="explore-btn">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <!-- Карточка 2 -->
+                <a href="#" class="card">
+                    <img src="images/jeti-oguz.jpg" alt="Jeti-Oguz Gorge" class="card-img">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <span class="category">Natural Landmark</span>
+                        <h3>JETI-OGUZ GORGE</h3>
+                        <p>Explore the legendary red rock formations and spectacular mountain landscapes.</p>
+                        <span class="explore-btn">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <!-- Карточка 3 -->
+                <a href="#" class="card">
+                    <img src="images/skazka.jpg" alt="Skazka Canyon" class="card-img">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <span class="category">Canyon Adventure</span>
+                        <h3>SKAZKA CANYON</h3>
+                        <p>Discover extraordinary red sandstone formations shaped by nature over thousands of years.</p>
+                        <span class="explore-btn">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <!-- Карточка 4 -->
+                <a href="#" class="card">
+                    <img src="images/inylchek.jpg" alt="Inylchek" class="card-img">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <span class="category">Mountain Adventure</span>
+                        <h3>INYLCHEK</h3>
+                        <p>Experience dramatic mountain scenery, impressive glaciers and the remote wilderness.</p>
+                        <span class="explore-btn">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <!-- Карточка 5 -->
+                <a href="#" class="card">
+                    <img src="images/karakol.jpg" alt="Karakol Ski Resort" class="card-img">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <span class="category">Ski Resort</span>
+                        <h3>KARAKOL SKI RESORT</h3>
+                        <p>Enjoy snowy mountain landscapes, skiing and unforgettable winter adventures.</p>
+                        <span class="explore-btn">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <!-- Карточка 6 -->
+                <a href="#" class="card">
+                    <img src="images/altyn-arashan.jpg" alt="Altyn Arashan" class="card-img">
+                    <div class="card-overlay"></div>
+                    <div class="card-content">
+                        <span class="category">Mountain Valley</span>
+                        <h3>ALTYN ARASHAN</h3>
+                        <p>Discover alpine landscapes, mountain forests and natural hot springs surrounded by beautiful peaks.</p>
+                        <span class="explore-btn">Explore <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ (FOOTER) -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Discover Kyrgyzstan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
